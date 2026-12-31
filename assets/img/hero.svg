@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Hero photo placeholder">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b120b"/>
+      <stop offset="0.55" stop-color="#5a3113"/>
+      <stop offset="1" stop-color="#c07a3e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.38" r="0.55">
+      <stop offset="0" stop-color="#ffcf9e" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffcf9e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+  <g transform="translate(400 430)" fill="none" stroke="#f6e7d6" stroke-opacity="0.9" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-70 -150 L-70 110"/>
+    <path d="M-70 -150 C90 -120 110 60 -70 110"/>
+    <circle cx="62" cy="36" r="20" fill="#f6e7d6" stroke="none"/>
+    <path d="M-112 -60 L-28 -60 M-112 -20 L-28 -20 M-112 20 L-28 20"/>
+  </g>
+  <text x="400" y="720" text-anchor="middle" font-family="Instrument Sans, Arial, sans-serif" font-size="38" font-weight="600" fill="#fdf3e7">Rei — Photo Placeholder</text>
+  <text x="400" y="768" text-anchor="middle" font-family="Source Code Pro, monospace" font-size="22" fill="#f6dcc2" opacity="0.8">assets/img/hero.svg</text>
+</svg>
